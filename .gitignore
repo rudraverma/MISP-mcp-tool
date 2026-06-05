@@ -45,3 +45,8 @@ desktop.ini
 # Logs
 *.log
 logs/
+
+# Test / temp scripts (may contain credentials)
+test_live.py
+scripts/setup_schedule.py
+scripts/cache_feeds.log
