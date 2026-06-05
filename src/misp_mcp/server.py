@@ -18,7 +18,7 @@ load_dotenv()
 
 mcp = FastMCP(
     "misp-mcp",
-    description=(
+    instructions=(
         "Full-control MISP server management via MCP. "
         "Manage events, attributes, feeds, users, sync servers, and run diagnostics "
         "on any MISP instance — Docker, VM, bare metal, or cloud-hosted."
